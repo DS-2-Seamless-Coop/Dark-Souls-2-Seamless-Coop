@@ -1,0 +1,10 @@
+[package]
+name = "ds2sc-cfg"
+version = "0.2.0"
+edition = "2021"
+description = "Rust configuration generator for Dark Souls 2 SOTFS 1.03 Seamless Coop sessions"
+license = "MIT"
+
+[[bin]]
+name = "ds2sc-cfg"
+path = "src/main.rs"
